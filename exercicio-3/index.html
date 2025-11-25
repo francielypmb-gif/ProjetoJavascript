@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercício 3: Contar Vogais</title>
+
+    <style>
+        /* Ajustes gerais para centralizar e organizar a página */
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background-color: #f4f4f4;
+            flex-direction: column; /* Organiza os elementos na vertical */
+        }
+
+        h1 {
+            color: #333;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        /* Estilo do campo de texto (input) */
+        #texto {
+            width: 100%; /* O campo de texto vai ocupar 100% da largura disponível */
+            padding: 10px;
+            margin: 10px 0; /* Pequeno espaçamento para o campo e botão não ficarem grudados */
+            font-size: 16px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            box-sizing: border-box; /* Inclui o padding no tamanho total */
+            display: block;
+        }
+
+        /* Estilo do botão */
+        #alterarTexto {
+            padding: 12px 24px;
+            font-size: 16px;
+            width: 100%; /* O botão vai ocupar 100% da largura disponível */
+            border-radius: 8px;
+            cursor: pointer;
+            margin-top: 0; /* Remove o espaço superior, se houver */
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            transition: transform 0.3s ease, background-color 0.3s ease;
+        }
+
+        /* Efeito de hover no botão (quando o mouse passa por cima) */
+        #alterarTexto:hover {
+            background-color: #45a049;
+            transform: scale(1.05);
+        }
+
+        /* Efeito de clique no botão (quando pressionado) */
+        #alterarTexto:active {
+            transform: scale(0.98);
+        }
+
+        /* Resultado (número de vogais) */
+        #resultadoVogais {
+            font-size: 18px;
+            color: #333;
+            margin-top: 10px; /* Espaço para o resultado aparecer abaixo do botão */
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Exercício 3: Contar Vogais em uma String</h1>
+
+    <!-- Caixa de texto onde o usuário irá digitar a frase -->
+    <input type="text" id="texto" value="A aurora iluminava a imensa paisagem azulada enquanto as árvores ecoavam uma melodia suave e harmoniosa ao vento." />
+
+    <button id="contarVogais">Contar Vogais</button>
+
+    <!-- Onde será exibido o resultado -->
+    <p id="resultadoVogais"></p>
+
+    <script src="script.js"></script> <!-- Link para o arquivo JS -->
+</body>
+</html>
